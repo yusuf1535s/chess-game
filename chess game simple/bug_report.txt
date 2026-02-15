@@ -1,0 +1,111 @@
+----- 04/06/19 08:54:09 -----
+Traceback (most recent call last):
+  File "/Users/bibek/Downloads/SimpleChess_GamePYTHON/chess game simple/gui.py", line 166, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 11/10/24 00:04:55 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 167, in play_as
+KeyboardInterrupt
+
+Playing as BLACK:
+	e2e4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq e3 0 1
+-----------------------------
+
+----- 11/10/24 00:14:48 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 161, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 11/10/24 00:14:50 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 161, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 11/10/24 00:14:53 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 162, in play_as
+    print_board(game.board, color)
+  File "D:\chess\chess\chess game simple\gui.py", line 108, in print_board
+    SCREEN.blit(pygame.transform.scale(BLACK_QUEEN,  (SQUARE_SIDE,SQUARE_SIDE)), get_square_rect(chess.bb2str(position)))
+KeyboardInterrupt
+
+Playing as BLACK:
+	g1f3
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1
+-----------------------------
+
+----- 11/10/24 00:19:34 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 161, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as WHITE:
+	
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+-----------------------------
+
+----- 11/10/24 01:58:38 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 161, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as BLACK:
+	d2d4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq d3 0 1
+-----------------------------
+
+----- 11/10/24 01:58:40 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 161, in play_as
+    CLOCK.tick(CLOCK_TICK)
+KeyboardInterrupt
+
+Playing as BLACK:
+	d2d4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq d3 0 1
+-----------------------------
+
+----- 11/10/24 02:20:44 -----
+Traceback (most recent call last):
+  File "D:\chess\chess\chess game simple\gui.py", line 180, in play_as
+    leaving_square = coord2str(event.pos, color)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\chess\chess\chess game simple\gui.py", line 90, in coord2str
+    return chess.FILES[file_index] + chess.RANKS[rank_index]
+                                     ~~~~~~~~~~~^^^^^^^^^^^^
+IndexError: list index out of range
+
+Playing as BLACK:
+	g1f3 d7d6 d2d4
+	rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+	rnbqkbnr/pppppppp/8/8/8/5N2/PPPPPPPP/RNBQKB1R b KQkq - 1 1
+	rnbqkbnr/ppp1pppp/3p4/8/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 0 2
+	rnbqkbnr/ppp1pppp/3p4/8/3P4/5N2/PPP1PPPP/RNBQKB1R b KQkq d3 0 2
+-----------------------------
+
